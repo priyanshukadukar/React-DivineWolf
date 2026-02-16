@@ -1,0 +1,407 @@
+/* ================= JOIN OUR TEAM SECTION ================= */
+.join-team {
+    background: #f9cd2f;
+    padding: 120px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.join-team h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 64px;
+    font-weight: 500;
+    margin-bottom: 18px;
+    color: #000;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.8s ease;
+}
+
+.join-team .tagline {
+    font-family: "Great Vibes", cursive;
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #000;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.9s ease;
+}
+
+.join-team p {
+    max-width: 900px;
+    margin: 0 auto 50px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #000;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 1s ease;
+}
+
+.join-team.active h1,
+.join-team.active .tagline,
+.join-team.active p {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.apply-link {
+    text-decoration: none;
+    display: inline-block;
+}
+
+.apply-btn {
+    background: #000;
+    color: #cfa44a;
+    border: 2px solid #000;
+    padding: 16px 52px;
+    font-size: 16px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    font-weight: 600;
+}
+
+.apply-btn:hover {
+    background: #c00000;
+    color: #000;
+    border: 2px solid #000;
+    box-shadow: 0 0 18px rgba(0, 0, 0, 0.4);
+    transform: translateY(-2px);
+}
+
+/* ================= NEWSLETTER + MAP SECTION ================= */
+.top-yellow {
+    height: 18px;
+    background: #f1c232;
+}
+
+.top-red {
+    height: 8px;
+    background: #c00000;
+}
+
+.newsletter-section {
+    display: flex;
+    min-height: 520px;
+    background: #fff;
+    color: #000;
+}
+
+.newsletter-left {
+    flex: 1;
+    padding: 80px 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.newsletter-left h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 54px;
+    line-height: 1.1;
+    margin-bottom: 30px;
+    color: #000;
+}
+
+.newsletter-left p {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.form-group {
+    width: 100%;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+    color: #000;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+.form-row input {
+    border: none;
+    border-bottom: 2px solid #000;
+    width: 320px;
+    font-size: 16px;
+    padding: 8px 0;
+    outline: none;
+    background: transparent;
+    transition: border-color 0.3s ease;
+}
+
+.form-row input:focus {
+    border-bottom-color: #c00000;
+}
+
+.form-row input::placeholder {
+    color: #999;
+    font-size: 14px;
+}
+
+.form-row input:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.form-row button {
+    background: #000;
+    color: #cfa44a;
+    border: none;
+    padding: 14px 40px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 1px;
+}
+
+.form-row button:hover:not(:disabled) {
+    background: #333;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.form-row button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.newsletter-right {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Google Maps */
+.google-map,
+#map {
+    width: 100%;
+    height: 100%;
+    min-height: 520px;
+}
+
+/* Success/Error Messages */
+.success-message {
+    background: #4caf50;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    animation: slideIn 0.3s ease;
+}
+
+.error-message {
+    background: #f44336;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    animation: slideIn 0.3s ease;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+    .join-team h1 {
+        font-size: 54px;
+    }
+
+    .join-team .tagline {
+        font-size: 32px;
+    }
+
+    .newsletter-left {
+        padding: 60px 40px;
+    }
+
+    .newsletter-left h1 {
+        font-size: 44px;
+    }
+
+    .form-row input {
+        width: 280px;
+    }
+}
+
+@media (max-width: 900px) {
+    .newsletter-section {
+        flex-direction: column;
+    }
+
+    .newsletter-left {
+        padding: 60px 40px;
+    }
+
+    .newsletter-right {
+        min-height: 400px;
+    }
+
+    .google-map,
+    #map {
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .join-team {
+        padding: 80px 20px;
+        min-height: 60vh;
+    }
+
+    .join-team h1 {
+        font-size: 42px;
+    }
+
+    .join-team .tagline {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .join-team p {
+        font-size: 16px;
+        margin-bottom: 40px;
+    }
+
+    .apply-btn {
+        padding: 14px 44px;
+    }
+
+    .newsletter-left {
+        padding: 50px 30px;
+    }
+
+    .newsletter-left h1 {
+        font-size: 38px;
+    }
+
+    .newsletter-left p {
+        font-size: 16px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .form-row input {
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .form-row button {
+        width: 100%;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .join-team {
+        padding: 60px 15px;
+    }
+
+    .join-team h1 {
+        font-size: 32px;
+    }
+
+    .join-team .tagline {
+        font-size: 24px;
+    }
+
+    .join-team p {
+        font-size: 15px;
+    }
+
+    .apply-btn {
+        padding: 12px 36px;
+        font-size: 14px;
+    }
+
+    .newsletter-left {
+        padding: 40px 20px;
+    }
+
+    .newsletter-left h1 {
+        font-size: 32px;
+    }
+
+    .newsletter-left p {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .form-group label {
+        font-size: 12px;
+    }
+
+    .form-row button {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .newsletter-right {
+        min-height: 300px;
+    }
+
+    .google-map,
+    #map {
+        min-height: 300px;
+    }
+
+    .success-message,
+    .error-message {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= PRINT STYLES ================= */
+@media print {
+    .join-team {
+        background: none;
+        border: 1px solid #ddd;
+    }
+
+    .apply-btn,
+    .form-row button {
+        display: none;
+    }
+
+    .newsletter-section {
+        break-inside: avoid;
+    }
+
+    .google-map {
+        border: 1px solid #ddd;
+    }
+}

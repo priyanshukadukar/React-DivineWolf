@@ -1,0 +1,396 @@
+/* ================= MENU GRID CONTAINER ================= */
+.menu-grid-container {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+/* ================= MENU SECTIONS ================= */
+.menu-section {
+    background: #fff;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border-top: 5px solid #c00000;
+    height: auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-section:hover {
+    box-shadow: 0 15px 40px rgba(192, 0, 0, 0.15);
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #000;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #333;
+    position: relative;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.section-title:after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100px;
+    height: 2px;
+    background: #c00000;
+}
+
+.section-description {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    font-style: italic;
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 4px solid #c00000;
+}
+
+/* ================= MENU ITEMS ================= */
+.menu-category {
+    margin-bottom: 40px;
+}
+
+.category-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 4px solid #c00000;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 25px 0;
+    border-bottom: 1px solid #eee;
+    transition: all 0.3s ease;
+}
+
+.menu-item:hover {
+    background-color: #f9f9f9;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-left: -10px;
+    margin-right: -10px;
+    border-radius: 5px;
+}
+
+.item-info {
+    flex: 1;
+    padding-right: 20px;
+}
+
+.item-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.item-name .hot-badge {
+    background: #c00000;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.item-description {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+.item-price {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #c00000;
+    font-weight: 700;
+    min-width: 80px;
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* ================= MENU NOTES ================= */
+.menu-note {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    border-left: 4px solid #c00000;
+}
+
+.menu-note p {
+    margin: 10px 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+.menu-note .flavors-list {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.menu-note .highlight {
+    color: #c00000;
+    font-size: 15px;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px dashed #ddd;
+}
+
+/* ================= BUTTONS ================= */
+.order-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+    grid-column: 1 / -1;
+}
+
+.order-btn {
+    padding: 15px 40px;
+    background: #c00000;
+    color: #fff;
+    border: 2px solid #c00000;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+.order-btn:hover {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.order-btn.secondary {
+    background: transparent;
+    color: #000;
+    border-color: #000;
+}
+
+.order-btn.secondary:hover {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+}
+
+/* ================= FULL WIDTH SECTIONS ================= */
+.full-width-section {
+    grid-column: 1 / -1;
+}
+
+/* ================= ALLERGY NOTICE ================= */
+.allergy-notice {
+    background: #fff8e1;
+    border-left: 4px solid #ff9800;
+    padding: 15px 20px;
+    margin: 30px 0 0;
+    border-radius: 5px;
+    grid-column: 1 / -1;
+}
+
+.allergy-notice p {
+    color: #333;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Delay animations for each section */
+.menu-section:nth-child(1) { animation-delay: 0.1s; }
+.menu-section:nth-child(2) { animation-delay: 0.2s; }
+.menu-section:nth-child(3) { animation-delay: 0.3s; }
+.menu-section:nth-child(4) { animation-delay: 0.4s; }
+.menu-section:nth-child(5) { animation-delay: 0.5s; }
+.menu-section:nth-child(6) { animation-delay: 0.6s; }
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+    .menu-grid-container {
+        padding: 0 30px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 900px) {
+    .menu-grid-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .menu-section {
+        padding: 30px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-grid-container {
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+
+    .menu-section {
+        padding: 25px;
+    }
+
+    .section-title {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .menu-item {
+        flex-direction: column;
+        gap: 10px;
+        padding: 20px 0;
+    }
+
+    .item-info {
+        padding-right: 0;
+    }
+
+    .item-price {
+        text-align: left;
+        width: 100%;
+        font-size: 22px;
+    }
+
+    .category-title {
+        font-size: 22px;
+    }
+
+    .order-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .order-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .menu-grid-container {
+        padding: 0 15px;
+        margin: 30px auto;
+    }
+
+    .menu-section {
+        padding: 20px;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    .category-title {
+        font-size: 20px;
+        padding-left: 12px;
+    }
+
+    .item-name {
+        font-size: 16px;
+    }
+
+    .item-description {
+        font-size: 13px;
+    }
+
+    .item-price {
+        font-size: 20px;
+    }
+
+    .menu-note {
+        padding: 15px;
+    }
+
+    .menu-note .flavors-list {
+        font-size: 13px;
+    }
+
+    .allergy-notice {
+        padding: 12px 15px;
+    }
+
+    .allergy-notice p {
+        font-size: 12px;
+    }
+}
+
+/* ================= PRINT STYLES ================= */
+@media print {
+    .menu-grid-container {
+        margin: 20px auto;
+    }
+
+    .menu-section {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+    }
+
+    .order-buttons,
+    .allergy-notice {
+        display: none;
+    }
+}

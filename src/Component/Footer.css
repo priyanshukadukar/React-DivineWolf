@@ -1,0 +1,166 @@
+/* ================= FOOTER GRID ================= */
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    background: #1f5a91;
+    border-top: 2px solid #fff;
+    border-bottom: 2px solid #fff;
+}
+
+.box {
+    padding: 70px 60px;
+    border-right: 2px solid #fff;
+    border-bottom: 2px solid #fff;
+    color: #fff;
+}
+
+.footer-grid .box:nth-child(2),
+.footer-grid .box:nth-child(4) {
+    border-right: none;
+}
+
+.footer-grid .box:nth-child(3),
+.footer-grid .box:nth-child(4) {
+    border-bottom: none;
+}
+
+.box h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+.box p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.phone {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons i {
+    font-size: 20px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.social-icons i:hover {
+    opacity: 0.8;
+}
+
+/* ================= POWERED BY ================= */
+.powered {
+    background: #000;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 14px;
+    color: #fff;
+}
+
+.powered span {
+    color: orange;
+}
+
+.powered a {
+    display: block;
+    margin-top: 10px;
+    color: #fff;
+    text-decoration: underline;
+    font-size: 13px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.powered a:hover {
+    opacity: 0.8;
+}
+
+/* ================= CHAT ICON ================= */
+.chat-icon {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    transition: transform 0.3s;
+}
+
+.chat-icon:hover {
+    transform: scale(1.1);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .box {
+        border-right: none;
+        padding: 40px 30px;
+    }
+
+    .footer-grid .box:nth-child(3) {
+        border-bottom: 2px solid #fff;
+    }
+    
+    .box h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+    
+    .box p {
+        font-size: 15px;
+    }
+    
+    .phone {
+        font-size: 16px;
+    }
+}
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px) {
+    .box {
+        padding: 30px 20px;
+    }
+    
+    .box h3 {
+        font-size: 18px;
+    }
+    
+    .box p {
+        font-size: 14px;
+    }
+    
+    .powered {
+        padding: 25px 15px;
+        font-size: 13px;
+    }
+    
+    .chat-icon {
+        bottom: 16px;
+        right: 16px;
+        width: 48px;
+        height: 48px;
+        font-size: 22px;
+    }
+}
